@@ -13,3 +13,6 @@
 [submodule "riscv"]
 	path = riscv
 	url = https://github.com/quintauris/rvbl_riscv.git
+[submodule "machine"]
+	path = machine
+	url = https://github.com/quintauris/rvbl_machine.git

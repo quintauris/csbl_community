@@ -20,6 +20,11 @@ rustup default 1.90
 
 cargo build \
     --target-dir ${build_tool} \
+    --manifest-path ${layers_root}/machine/tool/Cargo.toml \
+    --release
+
+cargo build \
+    --target-dir ${build_tool} \
     --manifest-path ${layers_root}/core/tool/Cargo.toml \
     --release
 
