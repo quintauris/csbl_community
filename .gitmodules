@@ -1,18 +1,18 @@
 [submodule "qemu"]
 	path = qemu
-	url = https://github.com/quintauris/rvbl_qemu.git
+	url = https://github.com/quintauris/csbl_qemu.git
 [submodule "core"]
 	path = core
-	url = https://github.com/quintauris/rvbl_core.git
+	url = https://github.com/quintauris/csbl_core.git
 [submodule "gnu"]
 	path = gnu
-	url = https://github.com/quintauris/rvbl_gnu.git
+	url = https://github.com/quintauris/csbl_gnu.git
 [submodule "llvm"]
 	path = llvm
-	url = https://github.com/quintauris/rvbl_llvm.git
+	url = https://github.com/quintauris/csbl_llvm.git
 [submodule "riscv"]
 	path = riscv
-	url = https://github.com/quintauris/rvbl_riscv.git
+	url = https://github.com/quintauris/csbl_riscv.git
 [submodule "machine"]
 	path = machine
-	url = https://github.com/quintauris/rvbl_machine.git
+	url = https://github.com/quintauris/csbl_machine.git
