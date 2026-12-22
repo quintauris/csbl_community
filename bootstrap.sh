@@ -32,9 +32,9 @@ if [[ ":$PATH:" != *":${build_tool}/release:"* ]]; then
     export PATH="${PATH:+"$PATH:"}${build_tool}/release"
 fi
 
-export RVBL_ROOT=${layers_root}
-export RVBL_BUILD=${build}
-export RVBL_TOOL=${build_tool}/release
+export CSBL_ROOT=${layers_root}
+export CSBL_BUILD=${build}
+export CSBL_TOOL=${build_tool}/release
 
 echo ""
 echo "Now run 'rave' to get this party started. Fox example:"
