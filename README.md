@@ -1,13 +1,13 @@
-# The RISC-V Base Layer
+# The Common Software Base Layer
 Quintauris <www.quintauris.com>
 
 ## Overview
 
-This manual introduces the RISC-V Base Layer project providing concepts, architecture, conventions, procedures and best practices for its users.
+This manual introduces the Common Software Layer project providing concepts, architecture, conventions, procedures and best practices for its users.
 
-The RISC-V Base Layer is a collaborative effort devoted to building a common _low-level_ software enviroment for the for RISC-V ecosystem. "Low-level" in this context means that no software stack (e.g. bootloader, operating system, run-time libraries) is assumed to be present in the target machine.
+The Common Software Base Layer is a collaborative effort devoted to building a common _low-level_ multi-architecture software enviroment, initially targeting the RISC-V ecosystem. "Low-level" in this context means that no software stack (e.g. bootloader, operating system, run-time libraries) is assumed to be present in the target machine.
 
-### What's in the RISC-V Base Layer
+### What's in the Common Software Base Layer
 
 * A well-documented, model-driven and modular software architecture
 * A hardware (e.g. peripherals, machines, etc) meta-model definition
@@ -17,7 +17,7 @@ The RISC-V Base Layer is a collaborative effort devoted to building a common _lo
 * Machine configurations
 * A build management tool to wrangle all of the above (`rave`)
 
-### What's NOT in the RISC-V Base Layer
+### What's NOT in the Common Software Base Layer
 
 * An Operating System
 * An Integrated Development Environment
@@ -25,11 +25,11 @@ The RISC-V Base Layer is a collaborative effort devoted to building a common _lo
 
 ## License
 
-The RISC-V Base Layer is licensed under the Apache 2.0 license. See [LICENSE](LICENSE.txt) for details.
+The Common Software Base Layer is licensed under the Apache 2.0 license. See [LICENSE](LICENSE.txt) for details.
 
 ## Learn more
 
-Detailed project documentation can be browsed at <https://rvbl.quintauris.com/community/doc>.
+Detailed project documentation can be browsed at <https://csbl.quintauris.com/community/doc>.
 
 ## Contact
 
