@@ -1,4 +1,7 @@
 # The Common Software Base Layer
+
+![Quintauris](doc/quintauris_logo.png)
+
 Quintauris <www.quintauris.com>
 
 ## Overview
